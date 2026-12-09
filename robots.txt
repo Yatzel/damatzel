@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /frases.js
 
 Sitemap: https://damatzel.lat/sitemap.xml
