@@ -68,7 +68,7 @@ p{margin:0 0 1em}
 .eyebrow{display:block;font-size:.9rem;font-weight:600;color:var(--y);margin-bottom:.7rem}
 
 /* Colección */
-.home-month-grid,.album-month-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));align-items:start}
+.home-month-grid,.album-month-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr))}
 @media (min-width:721px){.home-month-grid,.album-month-grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}}
 .tile{position:relative;display:block;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;text-decoration:none;background:var(--bg2);border:1px solid var(--line);isolation:isolate}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
@@ -76,7 +76,7 @@ p{margin:0 0 1em}
 .tile:hover img{transform:scale(1.06)}
 .tile .cap{position:absolute;left:1rem;right:1rem;bottom:.9rem;z-index:2;display:flex;flex-direction:column}
 .tile .cap b{font:600 1.35rem var(--serif)}.tile .cap small{color:var(--mute);font-size:.88rem}
-.tile--empty{display:grid;place-items:center;border-style:dashed;background:transparent;aspect-ratio:auto;min-height:7rem;padding:1rem .5rem}
+.tile--empty{display:grid;place-items:center;border-style:dashed;background:transparent;aspect-ratio:4/5;padding:1rem .5rem}
 .tile--empty::after{display:none}
 .tile--empty .cap{position:static;align-items:center;text-align:center;color:var(--mute)}
 .tile--empty .cap i{font-style:normal;font-size:1.6rem;color:var(--d);margin-bottom:.3rem}
