@@ -235,3 +235,12 @@ footer p{margin:.4rem 0}footer small{display:block;margin-bottom:1rem}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* Nombres completos */
+.hero .full-names{display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem .6rem}
+.full-names .nd{color:var(--d)}.full-names .ny{color:var(--y)}.full-names b{color:var(--mute);font-weight:400}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.person{padding:1.6rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.person .mono{display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;font:700 1.4rem var(--serif);color:#1a1024;margin-bottom:1rem}
+.p-d .mono{background:var(--d)}.p-y .mono{background:var(--y)}
+.person h3{font-size:1.5rem;margin-bottom:.5rem}.person p{color:var(--mute);margin:0}
