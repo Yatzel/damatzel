@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://damatzel.lat/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://damatzel.lat/album.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://damatzel.lat/tiempo.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://damatzel.lat/mes-01.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://damatzel.lat/mes-02.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://damatzel.lat/mes-08.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://damatzel.lat/mes-09.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://damatzel.lat/mes-10.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://damatzel.lat/mes-11.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>
