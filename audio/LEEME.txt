@@ -1,0 +1,6 @@
+Pon aquí el archivo de la canción con este nombre exacto:
+
+    algo-magico.mp3
+
+La página lo reproduce al entrar (y el botón ♫ de abajo lo pausa).
+Si no hay archivo, suena una cajita de música navideña que genera la propia página.
