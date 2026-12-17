@@ -1,0 +1,2 @@
+Aquí se guardan automáticamente las firmas (imágenes PNG).
+La web las sube con la función api/firma.js. No borres esta carpeta.

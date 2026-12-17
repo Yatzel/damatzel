@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tienes 12 cartas esperándote · Damatzel</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#150b1e"><meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.ico?v=2" sizes="any"><link rel="icon" href="icon-192.png?v=2" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="manifest" href="manifest.webmanifest?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=4"><link rel="stylesheet" href="css/12cartas.css?v=2"><link rel="stylesheet" href="css/12cartas-extra.css?v=1"></head>
+<body class="cartas-body"><a class="skip" href="#contenido">Saltar al contenido</a>
+<canvas id="snow" aria-hidden="true"></canvas>
+<nav class="navbar" aria-label="Principal"><a class="brand" href="index.html" aria-label="Damatzel, inicio">Dama<span>tzel</span> <i>♡</i></a><div class="nav-links"><a href="index.html">Inicio</a><a href="carta.html">Carta</a><a href="tiempo.html">Tiempo</a><a href="album.html">Álbum</a></div><button class="heart-launch" id="heartButton" type="button" aria-label="Lanzar letras D y Y"><span>♥</span></button></nav>
+
+<main class="inner-page cartas-page" id="contenido">
+  <header class="cartas-hero">
+    <div class="lights" aria-hidden="true"></div>
+    <span class="eyebrow">De Navidad a Reyes · 25 dic → 5 ene</span>
+    <h1>Tienes <em>12 cartas</em> esperándote</h1>
+    <p class="cartas-sub">Una cada noche, de Navidad a Reyes 💌</p>
+    <p class="cartas-hint">Cada carta se revela a las 12:00 del día indicado y necesitas el código secreto para abrirla.</p>
+
+    <div class="next-box" id="nextBox" aria-live="polite">
+      <span class="next-label" id="nextLabel">La primera carta se revela en</span>
+      <div class="next-grid">
+        <div><b id="nxD">00</b><small>DÍAS</small></div>
+        <div><b id="nxH">00</b><small>HORAS</small></div>
+        <div><b id="nxM">00</b><small>MIN</small></div>
+        <div><b id="nxS">00</b><small>SEG</small></div>
+      </div>
+    </div>
+  </header>
+
+  <noscript><p class="cartas-hint">Necesitas activar JavaScript para ver tus cartas.</p></noscript>
+  <section class="cartas-grid" id="cartasGrid" aria-label="Las 12 cartas"></section>
+  <a class="back-link" href="index.html">← Volver al inicio</a>
+</main>
+
+<footer><a class="footer-brand" href="index.html">Damatzel ♡</a><p>Una historia de dos que sigue floreciendo.</p><small>Damaris Alina Moran Suclupe &amp; Yatzel Bryan Leon Melendez · desde el 13.09.2025</small><div class="footer-stars">✧ ✦ ♡ ✦ ✧</div></footer>
+
+<!-- Código de acceso -->
+<div class="gate" id="gate" hidden role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <div class="gate-card" id="gateCard">
+    <button class="gate-close" id="gateClose" type="button" aria-label="Cerrar">×</button>
+    <div class="gate-seal">🔐</div>
+    <h2 id="gateTitle">Código secreto</h2>
+    <p>Escribe el código para abrir tu carta ♡</p>
+    <input id="gateInput" type="password" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="••••••" aria-label="Código de acceso">
+    <p class="gate-error" id="gateError" role="alert" hidden>Ese no es el código, intenta otra vez 💔</p>
+    <button class="gate-btn" id="gateBtn" type="button">Abrir carta</button>
+  </div>
+</div>
+
+<!-- Lector de carta -->
+<div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-label="Carta">
+  <div class="reader-snow" aria-hidden="true"></div>
+  <button class="reader-close" id="readerClose" type="button" aria-label="Cerrar carta">×</button>
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Pausar música" title="Música">♫</button>
+  <div class="env-stage" id="envStage" aria-hidden="true">
+    <div class="env big opened-anim"><span class="seal">♥</span><div class="env-letter"></div></div>
+    <p class="env-hint">Abriendo tu carta…</p>
+  </div>
+  <div class="paper-wrap" id="paperWrap" hidden>
+    <article class="paper" id="paper"></article>
+  </div>
+</div>
+<div class="zoom" id="zoom" hidden><img alt=""></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+
+<script src="js/app.js"></script>
+<script src="js/cartas-data.js"></script>
+<script src="js/12cartas.js"></script>
+</body></html>
